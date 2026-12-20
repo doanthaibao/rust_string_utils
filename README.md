@@ -27,7 +27,7 @@ Add the following to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-rust_string_utils = "0.1.20"
+rust_string_utils = "0.1.21"
 ```
 
 ## List of methods
